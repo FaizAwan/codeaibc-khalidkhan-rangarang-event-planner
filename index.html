@@ -1,0 +1,113 @@
+<!doctype html><html lang="ur"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rangarang Event Planner — Party, Shadi, Birthday (Sample)</title>
+<meta name="description" content="Rang birangi event planning — sample website. Event picker, budget builder, WhatsApp booking.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Trebuchet MS',Verdana,sans-serif;background:#fff8ec;color:#2b1635;overflow-x:hidden}
+.wrap{max-width:1120px;margin:auto;padding:0 18px}a{color:inherit}
+.top{position:sticky;top:0;z-index:20;background:#2b1635;color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;gap:10px}
+.logo{font-weight:900;font-size:22px}.logo span{background:linear-gradient(90deg,#ff5d8f,#ffb703,#06d6a0,#118ab2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-block;background:#ff5d8f;color:#fff;padding:14px 24px;border-radius:16px 4px 16px 4px;font-weight:900;text-decoration:none;border:0;cursor:pointer;min-height:48px;box-shadow:5px 5px 0 #2b1635;transition:.2s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #2b1635}.btn.alt{background:#06d6a0;color:#06351f}
+.hero{position:relative;padding:76px 0 110px;background:radial-gradient(500px 300px at 12% 10%,#ffd6e7,transparent),radial-gradient(520px 320px at 88% 20%,#c8f4e4,transparent),radial-gradient(600px 360px at 50% 110%,#ffe9b8,transparent);overflow:hidden}
+.blob{position:absolute;border-radius:58% 42% 55% 45%/48% 56% 44% 52%;opacity:.85;animation:float 6s ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(0) rotate(0)}to{transform:translateY(-26px) rotate(9deg)}}
+.balloon{position:absolute;font-size:52px;animation:float 5s ease-in-out infinite alternate}
+.hero h1{font-size:clamp(40px,7.5vw,78px);line-height:1.02;margin:10px 0;max-width:760px}
+.hero h1 .r1{color:#ff5d8f}.hero h1 .r2{color:#118ab2}.hero h1 .r3{color:#e8890c}
+.hero p{font-size:18px;line-height:1.7;max-width:600px;color:#4a3555}
+.chip{display:inline-block;background:#fff;border:2px solid #2b1635;border-radius:99px;padding:8px 16px;font-weight:800;margin:4px;box-shadow:3px 3px 0 #2b1635;animation:float 4s ease-in-out infinite alternate}
+.sample{background:#2b1635;color:#ffd166;font-size:11px;font-weight:900;padding:3px 9px;border-radius:99px;vertical-align:middle}
+.marq{background:#118ab2;color:#fff;overflow:hidden;white-space:nowrap;padding:11px 0;font-weight:900;transform:rotate(-1.2deg) scale(1.02)}
+.marq div{display:inline-block;animation:mq 20s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:64px 0}h2{font-size:clamp(28px,4.5vw,44px);margin:0 0 8px}.sub{line-height:1.7;color:#4a3555;max-width:680px}
+.picker{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+.ev{border:3px solid #2b1635;border-radius:24px;padding:24px 18px;cursor:pointer;transition:.25s;text-align:center}
+.ev .ic{font-size:44px}.ev h3{margin:10px 0 4px}.ev p{font-size:14px;line-height:1.55;color:#4a3555}
+.ev:hover{transform:translateY(-7px) rotate(-1deg)}.ev.on{box-shadow:8px 8px 0 #2b1635;transform:translateY(-5px)}
+.panel{background:#fff;border:3px solid #2b1635;border-radius:28px;padding:30px;box-shadow:10px 10px 0 #ffd166;display:grid;grid-template-columns:1.15fr .85fr;gap:28px}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:12px;border:2px dashed #cbb8d9;border-radius:16px;padding:14px 16px;margin:10px 0;cursor:pointer;min-height:56px}
+.opt.on{border-style:solid;border-color:#ff5d8f;background:#fff0f5}.opt span{color:#7a5c8f;font-size:14px;white-space:nowrap}
+label{font-weight:800;display:block;margin:16px 0 7px}
+input,select,textarea{width:100%;padding:14px;border:2px solid #cbb8d9;border-radius:12px;font-size:16px;min-height:48px;background:#fff}
+input[type=range]{accent-color:#ff5d8f;padding:0}.big{font-size:32px;color:#ff5d8f}
+.slip{background:#2b1635;color:#fff;border-radius:20px;padding:22px;line-height:1.9;height:fit-content;position:sticky;top:84px}
+.slip b{color:#ffd166}.reveal{opacity:0;transform:translateY(34px) rotate(.6deg);transition:.8s}.reveal.in{opacity:1;transform:none}
+footer{background:#2b1635;color:#e8d9f2;text-align:center;padding:36px 18px;line-height:1.8}
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#06351a;font-weight:900;padding:15px 20px;border-radius:999px;text-decoration:none;box-shadow:5px 5px 0 #2b1635}
+@media(max-width:860px){.picker{grid-template-columns:1fr 1fr}.panel{grid-template-columns:1fr}.slip{position:static}}
+@media(max-width:520px){.picker{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header class="top"><div class="wrap"><div class="logo">🎈 <span>RANGARANG</span> Events</div><a class="btn alt" href="#book">Event Book Karein</a></div></header>
+<div class="hero"><div class="blob" style="width:220px;height:220px;background:#ff5d8f;right:-60px;top:30px"></div>
+<div class="blob" style="width:150px;height:150px;background:#06d6a0;left:-40px;bottom:40px;animation-delay:1s"></div>
+<div class="balloon" style="right:12%;top:56px">🎈</div><div class="balloon" style="right:22%;top:150px;animation-delay:1.4s">🎉</div>
+<div class="wrap"><span class="chip">Birthday 🎂</span><span class="chip" style="animation-delay:.6s">Mehndi 🌼</span><span class="chip" style="animation-delay:1.2s">Shadi 💐</span>
+<h1>Har party mein<br><span class="r1">rang</span>, <span class="r2">roshni</span> aur<br><span class="r3">dhoom!</span></h1>
+<p>Theme decoration, DJ, khana, photography — sab ek jagah. Pehle event chunein, phir apna budget khud banayein. <span class="sample">SAMPLE</span></p>
+<a class="btn" href="#picker">Event Chunein ↓</a> <a class="btn alt" href="#budget">Budget Banayein</a></div></div>
+<div class="marq"><div>🎈 BIRTHDAY • 🌼 MEHNDI • 💐 SHADI • 🎓 GRADUATION • 🏢 OFFICE PARTY • 🎈 BIRTHDAY • 🌼 MEHNDI • 💐 SHADI • 🎓 GRADUATION • 🏢 OFFICE PARTY •&nbsp;</div></div>
+<section id="picker"><div class="wrap reveal"><h2>1️⃣ Event type chunein</h2><p class="sub">Card dabayein — budget builder aur booking slip usi hisab se badal jayegi. Qeematein Sample hain.</p>
+<div class="picker" id="evGrid"></div></div></section>
+<section id="budget" style="background:#fff0f5"><div class="wrap reveal"><h2>2️⃣ Apna budget khud banayein</h2>
+<p class="sub">Jo cheez chahiye us par click karein, total live badalta rahega.</p>
+<div class="panel"><div><div id="opts"></div>
+<label>Mehman kitne? <span class="big" id="gOut">100</span></label>
+<input type="range" id="guests" min="20" max="800" step="10" value="100">
+<p style="line-height:1.7">Khana per-head <b id="perHead"></b> (Sample) mehmanon ke hisab se jud jayega.</p>
+</div><div class="slip" id="budgetSlip"></div></div></div></section>
+<section id="book"><div class="wrap reveal"><h2>3️⃣ Booking bhejein</h2><p class="sub">Submit par event ki poori tafseel WhatsApp par jayegi. Advance JazzCash / Easypaisa / Cash.</p>
+<div class="panel"><form id="form">
+<label>Aapka naam</label><input id="name" required placeholder="Masalan: Fatima Noor">
+<label>Mobile number</label><input id="phone" required inputmode="tel" placeholder="03XX-XXXXXXX">
+<label>Event ki date</label><input id="date" type="date" required>
+<label>Sheher / venue</label><input id="venue" placeholder="Masalan: Lahore, ghar ka lawn">
+<label>Theme note</label><textarea id="note" rows="3" placeholder="Pink-gold theme, cartoon characters..."></textarea>
+<br><button class="btn" type="submit" style="width:100%">WhatsApp Par Booking Bhejein 🎉</button>
+</form><div class="slip" id="bookSlip"></div></div></div></section>
+<footer>Rangarang Event Planner <span class="sample">SAMPLE WEBSITE</span><br>Pakistan • WhatsApp: 0305 8545286 • JazzCash / Easypaisa / Cash<br>Qeematein Sample hain — asal qeematein client lagayega.</footer>
+<a class="wa" href="https://wa.me/923058545286?text=Assalamualaikum!%20Rangarang%20event%20ki%20maloomat%20chahiye." target="_blank" rel="noopener">WhatsApp Karein</a>
+<script>
+/* ===== CLIENT SETTINGS / CONFIG — sirf yahan se badlein ===== */
+const CONFIG={
+ business:"Rangarang Event Planner",
+ whatsapp:"923058545286",
+ events:[
+  {name:"Birthday Party",icon:"🎂",color:"#fff0f5",base:25000,perHead:650,desc:"Balloons, theme cake table, games host."},
+  {name:"Mehndi / Mayun",icon:"🌼",color:"#fff7db",base:60000,perHead:950,desc:"Peela-hara decor, dholki, stage jhoola."},
+  {name:"Shadi / Walima",icon:"💐",color:"#e6f7f1",base:150000,perHead:1450,desc:"Stage, lighting, entry aur poora intezam."},
+  {name:"Office / School Event",icon:"🎓",color:"#e3f2fb",base:45000,perHead:750,desc:"Annual dinner, graduation, prize day."}
+ ],
+ addons:[
+  {name:"🎧 DJ + Sound System",price:18000},
+  {name:"📸 Photography + Video",price:35000},
+  {name:"🎈 Theme Decoration Premium",price:22000},
+  {name:"🍰 Cake + Dessert Table",price:12000},
+  {name:"🤡 Kids Games Host / Mascot",price:9000},
+  {name:"💡 Fairy Lights + Entry Arch",price:14000}
+ ]};
+/* ===== CONFIG KHATAM ===== */
+const $=id=>document.getElementById(id),fmt=n=>"Rs "+n.toLocaleString("en-PK");
+let ev=0;const chosen=new Set([0,2]);
+$("evGrid").innerHTML=CONFIG.events.map((e,i)=>`<article class="ev" data-i="${i}" style="background:${e.color}"><div class="ic">${e.icon}</div><h3>${e.name}</h3><p>${e.desc}</p><b>${fmt(e.base)} se shuru</b><br><span class="sample">SAMPLE</span></article>`).join("");
+$("opts").innerHTML=CONFIG.addons.map((a,i)=>`<div class="opt" data-i="${i}"><b>${a.name}</b><span>+ ${fmt(a.price)}</span></div>`).join("");
+function totals(){const e=CONFIG.events[ev],g=+$("guests").value;
+ const add=[...chosen].reduce((s,i)=>s+CONFIG.addons[i].price,0);
+ return{e,g,add,food:g*e.perHead,total:e.base+add+g*e.perHead};}
+function render(){document.querySelectorAll(".ev").forEach((c,i)=>c.classList.toggle("on",i===ev));
+ document.querySelectorAll(".opt").forEach((c,i)=>c.classList.toggle("on",chosen.has(i)));
+ const t=totals();$("gOut").textContent=t.g;$("perHead").textContent=fmt(t.e.perHead);
+ const addList=[...chosen].map(i=>CONFIG.addons[i].name).join(", ")||"Koi extra nahi";
+ $("budgetSlip").innerHTML=`<b>🎉 BUDGET SLIP (Sample)</b><br>Event: <b>${t.e.icon} ${t.e.name}</b><br>Base package: ${fmt(t.e.base)}<br>Extras: ${fmt(t.add)}<br>Khana (${t.g} mehman): ${fmt(t.food)}<br>—————————<br>Total andaza: <b>${fmt(t.total)}</b>`;
+ $("bookSlip").innerHTML=`<b>🎈 BOOKING SLIP (Sample)</b><br>Naam: ${$("name").value||"—"}<br>Mobile: ${$("phone").value||"—"}<br>Date: ${$("date").value||"—"}<br>Event: <b>${t.e.name}</b> • ${t.g} mehman<br>Extras: ${addList}<br>Venue: ${$("venue").value||"—"}<br>Total andaza: <b>${fmt(t.total)}</b>`;}
+document.querySelectorAll(".ev").forEach(c=>c.onclick=()=>{ev=+c.dataset.i;render();document.getElementById("budget").scrollIntoView({behavior:"smooth"});});
+document.querySelectorAll(".opt").forEach(c=>c.onclick=()=>{const i=+c.dataset.i;chosen.has(i)?chosen.delete(i):chosen.add(i);render();});
+$("guests").addEventListener("input",render);
+["name","phone","date","venue","note"].forEach(id=>$(id).addEventListener("input",render));
+$("form").onsubmit=e=>{e.preventDefault();const t=totals();
+ const msg=`Assalamualaikum! ${CONFIG.business} booking:%0ANaam: ${encodeURIComponent($("name").value)}%0AMobile: ${encodeURIComponent($("phone").value)}%0ADate: ${$("date").value}%0AEvent: ${encodeURIComponent(t.e.name)}%0AMehman: ${t.g}%0AExtras: ${encodeURIComponent([...chosen].map(i=>CONFIG.addons[i].name).join(", ")||"-")}%0AVenue: ${encodeURIComponent($("venue").value||"-")}%0ATotal andaza (Sample): ${fmt(t.total)}%0ANote: ${encodeURIComponent($("note").value||"-")}`;
+ window.open(`https://wa.me/${CONFIG.whatsapp}?text=${msg}`,"_blank");};
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+render();
+</script></body></html>
